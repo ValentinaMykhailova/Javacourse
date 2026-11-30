@@ -36,48 +36,48 @@ public class Main {
         System.out.println("Total Order Price: " + totalOrderPrice);
     }
 
-    static public double calculatePriceUnits(double pricePerUnit, int quantity) {
+    public static double calculatePriceUnits(double pricePerUnit, int quantity) {
         return pricePerUnit * quantity;
     }
 
-    static public double calculateWeightOrder(double weightPerUnit, int quantity) {
+    public static double calculateWeightOrder(double weightPerUnit, int quantity) {
         return weightPerUnit * quantity;
     }
 
-    static public double calculateDeliveryOrderPrice(double weightOrder) {
+    public static double calculateDeliveryOrderPrice(double weightOrder) {
         if (weightOrder < 2) {
             return 5;
         }
         return 12;
     }
 
-    static public int calculatePercentDiscount(boolean hasDiscount, double priceUnits) {
+    public static int calculatePercentDiscount(boolean hasDiscount, double priceUnits) {
         if (hasDiscount && priceUnits > 50) {
             return 10;
         }
         return 0;
     }
 
-    static public double calculateDiscountPrice(int percentDiscount, double priceUnits) {
+    public static double calculateDiscountPrice(int percentDiscount, double priceUnits) {
         return priceUnits / 100 * percentDiscount;
     }
 
-    static public double calculatePriceUnitsWithDiscount(double priceUnits, double priceDiscount) {
+    public static double calculatePriceUnitsWithDiscount(double priceUnits, double priceDiscount) {
         return priceUnits - priceDiscount;
     }
 
-    static public int calculatePercentDuty(double priceUnitsWithDiscount, boolean hasDiscount) {
+    public static int calculatePercentDuty(double priceUnitsWithDiscount, boolean hasDiscount) {
         if (priceUnitsWithDiscount > 100 && !hasDiscount) {
             return 10;
         }
         return 0;
     }
 
-    static public double calculateDutyPrice(int percentDuty, double priceUnitsWithDiscount) {
+    public static double calculateDutyPrice(int percentDuty, double priceUnitsWithDiscount) {
         return priceUnitsWithDiscount / 100 * percentDuty;
     }
 
-    static public double calculateTotalOrderPrice(double priceUnitsWithDiscount, double deliveryOrderPrice, double priceDuty){
+    public static double calculateTotalOrderPrice(double priceUnitsWithDiscount, double deliveryOrderPrice, double priceDuty){
         return priceUnitsWithDiscount + deliveryOrderPrice + priceDuty;
     }
 }
