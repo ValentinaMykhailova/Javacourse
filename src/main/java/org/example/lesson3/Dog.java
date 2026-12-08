@@ -1,6 +1,6 @@
 package org.example.lesson3;
 
-public class Dog extends Animal{
+public class Dog extends Animal {
 
     private String breed;
 

@@ -21,7 +21,6 @@ public class Main {
         cat2.makeSound();
         cat2.printInfo();
 
-
         Animal[] animals = new Animal[4];
         animals[0] = dog1;
         animals[1] = dog2;
@@ -30,8 +29,6 @@ public class Main {
         for (int i = 0; i < animals.length; i++) {
             animals[i].makeSound();
             animals[i].printInfo();
-
         }
-     }
-
+    }
 }
